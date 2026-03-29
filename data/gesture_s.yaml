@@ -1,0 +1,14 @@
+# 手势子集数据集配置
+# 使用方法：python train.py --data D:\SubsetDataset\gesture_subset.yaml
+
+path: D:/SubsetDataset
+train: D:/SubsetDataset/images/train
+val:   D:/SubsetDataset/images/val
+
+nc: 5
+names:
+  0: one
+  1: two
+  2: three
+  3: four
+  4: five
